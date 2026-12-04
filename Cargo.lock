@@ -58,7 +58,7 @@ checksum = "3ded4057c258ba199e2d26386d3af3780957ecaee6c4ef4041c6b4b8b97c0b06"
 [[package]]
 name = "blaze_ftc"
 version = "0.1.0"
-source = "git+https://github.com/SmhxFaunlol/blaze_ftc?branch=biobuzz-fixes#8628e96bf9d44632ceeec33b6573bad1b92f4008"
+source = "git+https://github.com/SmhxFaunlol/blaze_ftc?branch=biobuzz-fixes#24a5bcc42ff7be662222225bc9afabda4f2533c4"
 dependencies = [
  "android_logger",
  "atomptr",
